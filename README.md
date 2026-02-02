@@ -1,6 +1,6 @@
 
 
-## Problem
+## Problem 
 This is a simple end-to-end mlops project which takes data from [capital bikeshare](https://ride.capitalbikeshare.com/system-data) and transforms it with machine learning pipelines from training, model tracking and experimenting with [mlflow](https://mlflow.org/docs/latest/index.html#), ochestration with [prefect](https://orion-docs.prefect.io/) as workflow tool to deploying the model as a web service.
 
 The project runs locally and uses AWS S3 buckets to store model artifacts during model tracking and experimenting with mlflow.
