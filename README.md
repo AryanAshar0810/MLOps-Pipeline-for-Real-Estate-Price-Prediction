@@ -1,6 +1,4 @@
-# MLOPS PROJECT (End to End)
 
-This is project for the [MLOps ZoomCamp](https://github.com/DataTalksClub/mlops-zoomcamp) course [here](https://github.com/DataTalksClub/mlops-zoomcamp/blob/main/07-project/README.md) sponsored by [DataTalks.Club](https://datatalks.club/)
 
 ## Problem
 This is a simple end-to-end mlops project which takes data from [capital bikeshare](https://ride.capitalbikeshare.com/system-data) and transforms it with machine learning pipelines from training, model tracking and experimenting with [mlflow](https://mlflow.org/docs/latest/index.html#), ochestration with [prefect](https://orion-docs.prefect.io/) as workflow tool to deploying the model as a web service.
